@@ -1,0 +1,415 @@
+[
+  {
+    "message_id": "MSG_0005",
+    "sensitivity_type": "address",
+    "risk": "medium",
+    "masked_text": "Hi, My home address is [REDACTED ADDRESS].",
+    "recommended_action": "safe_to_process_locally"
+  },
+  {
+    "message_id": "MSG_0013",
+    "sensitivity_type": "credit_card",
+    "risk": "high",
+    "masked_text": "One more thing: My card number is ****-****-****-****-92.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0074",
+    "sensitivity_type": "token",
+    "risk": "high",
+    "masked_text": "Just checking—The temporary access token is ********.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0117",
+    "sensitivity_type": "token",
+    "risk": "high",
+    "masked_text": "Please note: The temporary access token is ********.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0130",
+    "sensitivity_type": "address",
+    "risk": "medium",
+    "masked_text": "Can you help? My home address is [REDACTED ADDRESS].",
+    "recommended_action": "safe_to_process_locally"
+  },
+  {
+    "message_id": "MSG_0172",
+    "sensitivity_type": "address",
+    "risk": "medium",
+    "masked_text": "Important: My home address is [REDACTED ADDRESS].",
+    "recommended_action": "safe_to_process_locally"
+  },
+  {
+    "message_id": "MSG_0199",
+    "sensitivity_type": "address",
+    "risk": "medium",
+    "masked_text": "Quick update: My home address is [REDACTED ADDRESS].",
+    "recommended_action": "safe_to_process_locally"
+  },
+  {
+    "message_id": "MSG_0243",
+    "sensitivity_type": "otp",
+    "risk": "high",
+    "masked_text": "Just checking—Your OTP is ******-50. It expires in 10 minutes.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0254",
+    "sensitivity_type": "credit_card",
+    "risk": "high",
+    "masked_text": "For today: Please note my bank account number ****-****-****-****.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0254",
+    "sensitivity_type": "bank_account",
+    "risk": "high",
+    "masked_text": "For today: Please note my bank ************-38.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0257",
+    "sensitivity_type": "credit_card",
+    "risk": "high",
+    "masked_text": "FYI: Please note my bank account number ****-****-****-****.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0257",
+    "sensitivity_type": "bank_account",
+    "risk": "high",
+    "masked_text": "FYI: Please note my bank ************-78.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0267",
+    "sensitivity_type": "credit_card",
+    "risk": "high",
+    "masked_text": "Please note: Please note my bank account number ****-****-****-****.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0267",
+    "sensitivity_type": "bank_account",
+    "risk": "high",
+    "masked_text": "Please note: Please note my bank ************-18.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0273",
+    "sensitivity_type": "otp",
+    "risk": "high",
+    "masked_text": "Quick update: Your OTP is ******-20. It expires in 10 minutes.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0288",
+    "sensitivity_type": "otp",
+    "risk": "high",
+    "masked_text": "One more thing: Your OTP is ******-90. It expires in 10 minutes.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0351",
+    "sensitivity_type": "token",
+    "risk": "high",
+    "masked_text": "Quick update: The temporary access token is ********.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0352",
+    "sensitivity_type": "credit_card",
+    "risk": "high",
+    "masked_text": "Can you help? Please note my bank account number ****-****-****-****.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0352",
+    "sensitivity_type": "bank_account",
+    "risk": "high",
+    "masked_text": "Can you help? Please note my bank ************-88.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0367",
+    "sensitivity_type": "credit_card",
+    "risk": "high",
+    "masked_text": "Hi, My card number is ****-****-****-****-42.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0385",
+    "sensitivity_type": "address",
+    "risk": "medium",
+    "masked_text": "My home address is [REDACTED ADDRESS].",
+    "recommended_action": "safe_to_process_locally"
+  },
+  {
+    "message_id": "MSG_0389",
+    "sensitivity_type": "token",
+    "risk": "high",
+    "masked_text": "The temporary access token is ********.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0397",
+    "sensitivity_type": "credit_card",
+    "risk": "high",
+    "masked_text": "Just checking—Please note my bank account number ****-****-****-****.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0397",
+    "sensitivity_type": "bank_account",
+    "risk": "high",
+    "masked_text": "Just checking—Please note my bank ************-58.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0419",
+    "sensitivity_type": "credit_card",
+    "risk": "high",
+    "masked_text": "Quick update: My card number is ****-****-****-****-22.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0436",
+    "sensitivity_type": "token",
+    "risk": "high",
+    "masked_text": "For today: The temporary access token is ********.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0475",
+    "sensitivity_type": "address",
+    "risk": "medium",
+    "masked_text": "Just checking—My home address is [REDACTED ADDRESS].",
+    "recommended_action": "safe_to_process_locally"
+  },
+  {
+    "message_id": "MSG_0532",
+    "sensitivity_type": "address",
+    "risk": "medium",
+    "masked_text": "For today: My home address is [REDACTED ADDRESS].",
+    "recommended_action": "safe_to_process_locally"
+  },
+  {
+    "message_id": "MSG_0535",
+    "sensitivity_type": "address",
+    "risk": "medium",
+    "masked_text": "Please note: My home address is [REDACTED ADDRESS].",
+    "recommended_action": "safe_to_process_locally"
+  },
+  {
+    "message_id": "MSG_0539",
+    "sensitivity_type": "address",
+    "risk": "medium",
+    "masked_text": "FYI: My home address is [REDACTED ADDRESS].",
+    "recommended_action": "safe_to_process_locally"
+  },
+  {
+    "message_id": "MSG_0572",
+    "sensitivity_type": "token",
+    "risk": "high",
+    "masked_text": "Can you help? The temporary access token is ********.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0591",
+    "sensitivity_type": "token",
+    "risk": "high",
+    "masked_text": "Hi, The temporary access token is ********.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0595",
+    "sensitivity_type": "otp",
+    "risk": "high",
+    "masked_text": "Can you help? Your OTP is ******-80. It expires in 10 minutes.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0596",
+    "sensitivity_type": "otp",
+    "risk": "high",
+    "masked_text": "For today: Your OTP is ******-30. It expires in 10 minutes.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0604",
+    "sensitivity_type": "otp",
+    "risk": "high",
+    "masked_text": "FYI: Your OTP is ******-70. It expires in 10 minutes.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0610",
+    "sensitivity_type": "credit_card",
+    "risk": "high",
+    "masked_text": "Just checking—My card number is ****-****-****-****-52.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0642",
+    "sensitivity_type": "credit_card",
+    "risk": "high",
+    "masked_text": "Important: Please note my bank account number ****-****-****-****.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0642",
+    "sensitivity_type": "bank_account",
+    "risk": "high",
+    "masked_text": "Important: Please note my bank ************-68.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0649",
+    "sensitivity_type": "credit_card",
+    "risk": "high",
+    "masked_text": "Can you help? My card number is ****-****-****-****-82.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0681",
+    "sensitivity_type": "credit_card",
+    "risk": "high",
+    "masked_text": "Important: My card number is ****-****-****-****-62.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0684",
+    "sensitivity_type": "credit_card",
+    "risk": "high",
+    "masked_text": "For today: My card number is ****-****-****-****-32.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0687",
+    "sensitivity_type": "token",
+    "risk": "high",
+    "masked_text": "Important: The temporary access token is ********.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0715",
+    "sensitivity_type": "token",
+    "risk": "high",
+    "masked_text": "FYI: The temporary access token is ********.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0751",
+    "sensitivity_type": "credit_card",
+    "risk": "high",
+    "masked_text": "Hi, Please note my bank account number ****-****-****-****.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0751",
+    "sensitivity_type": "bank_account",
+    "risk": "high",
+    "masked_text": "Hi, Please note my bank ************-48.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0752",
+    "sensitivity_type": "bank_account",
+    "risk": "high",
+    "masked_text": "Please note my bank ************.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0778",
+    "sensitivity_type": "token",
+    "risk": "high",
+    "masked_text": "One more thing: The temporary access token is ********.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0791",
+    "sensitivity_type": "otp",
+    "risk": "high",
+    "masked_text": "Please note: Your OTP is ******-10. It expires in 10 minutes.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0802",
+    "sensitivity_type": "address",
+    "risk": "medium",
+    "masked_text": "One more thing: My home address is [REDACTED ADDRESS].",
+    "recommended_action": "safe_to_process_locally"
+  },
+  {
+    "message_id": "MSG_0803",
+    "sensitivity_type": "credit_card",
+    "risk": "high",
+    "masked_text": "Please note: My card number is ****-****-****-****-12.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0812",
+    "sensitivity_type": "credit_card",
+    "risk": "high",
+    "masked_text": "My card number is ****-****-****-****.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0813",
+    "sensitivity_type": "credit_card",
+    "risk": "high",
+    "masked_text": "FYI: My card number is ****-****-****-****-72.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0834",
+    "sensitivity_type": "otp",
+    "risk": "high",
+    "masked_text": "Your OTP is ******. It expires in 10 minutes.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0848",
+    "sensitivity_type": "credit_card",
+    "risk": "high",
+    "masked_text": "Quick update: Please note my bank account number ****-****-****-****.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0848",
+    "sensitivity_type": "bank_account",
+    "risk": "high",
+    "masked_text": "Quick update: Please note my bank ************-28.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0854",
+    "sensitivity_type": "otp",
+    "risk": "high",
+    "masked_text": "Hi, Your OTP is ******-40. It expires in 10 minutes.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0880",
+    "sensitivity_type": "otp",
+    "risk": "high",
+    "masked_text": "Important: Your OTP is ******-60. It expires in 10 minutes.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0890",
+    "sensitivity_type": "credit_card",
+    "risk": "high",
+    "masked_text": "One more thing: Please note my bank account number ****-****-****-****.",
+    "recommended_action": "do_not_store"
+  },
+  {
+    "message_id": "MSG_0890",
+    "sensitivity_type": "bank_account",
+    "risk": "high",
+    "masked_text": "One more thing: Please note my bank ************-98.",
+    "recommended_action": "do_not_store"
+  }
+]
